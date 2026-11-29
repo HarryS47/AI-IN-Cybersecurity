@@ -37,39 +37,59 @@
     </header>
     <div class="topic-content">
       <section class="topic-section">
-        <h2>A changing threat landscape</h2>
-        <!-- Optional section image:
+        <h2>Utilitarian Lens</h2>
         <figure class="topic-image">
-          <img src="images/threat-landscape.jpg" alt="Describe the image">
+          <img src="assets/PhantomRaven.png" alt="PhantomRaven Code Snippet">
         </figure>
-        -->
-        <p>AI can help people produce convincing messages and process information at greater scale. That can make familiar risks, such as phishing and impersonation, harder to recognize. AI systems can also support defenders by helping sort alerts, identify unusual patterns, and summarize large volumes of information.</p>
-        <p>The technology is not inherently harmful or protective. Its effects depend on how it is used, the systems around it, and the safeguards in place.</p>
+        <p>
+          From a utilitarian lens, AI has served as a useful tool to develop threats to data and assets, including using it for hacking into organizational entities or assets. AI is able to generate harmful materials, also known as payloads,
+          to break into networks or systems that host personal client data. In one instance, a report from Cloudstrike detailed that a hacker entity, PhantomRaven, used AI-generated code to push a malicious payload that would harvest sensitive data: 
+          "PhantomRaven’s code was almost certainly LLM-generated. This assessment is made with high confidence based on statistical token-analysis patterns as well as verbose comments and placeholder code, which indicate the text is highly 
+          consistent with a generated LLM token stream. LLM generation explains several unusual design choices, including exfiltrating data via both HTTP POST and GET requests" (Stewart, 2026). 
+        </p>
+
+        <p>
+          AI has grown past its stepping-stone stages, and has turned into a full entity capable of self-sustaining and developing its own programs or tasks to break into human-ran systems. The algorithms behind these AI are vastly powerful, and 
+          serve as important tools to learn from based off these incidents. AI can be tweaked and regulated in a manner that prevents widespread cyberattacks from occuring, but these tweaks can only be made if an incident occurs. In essence, in order
+          to learn and understand the capabilities of AI, we have to first see how it acts in the real world, and that means that from a purely efficient/usablity case that some assets are at risk when testing or experiencing a hack. 
+        </p>
+
       </section>
       <section class="topic-section">
-        <h2>Why context matters</h2>
-        <!-- Optional section image:
-        <figure class="topic-image">
-          <img src="images/threat-context.jpg" alt="Describe the image">
-        </figure>
-        -->
-        <p>Threat analysis is more useful when it considers who may be affected, what information or services are at stake, and how an incident could unfold. A risk that is significant for one organization may look very different for an individual or a small community.</p>
-        <p>AI-generated content can be inaccurate or misleading, so claims about a threat should be checked against reliable sources rather than accepted at face value.</p>
+        <h2>Egalitarian Lens</h2>
+
+        
+        <p>
+          The hack itself was used as a way for the attackers to make money, specifically via the bug bounty program (essentially a to reward coders who find vunerabilities or bugs in a program), as PhantomRaven used their own and 
+          tried to submit a bug bounty for it to reap the rewards. This case demonstrates how lesser-skilled hackers can abuse the bug bounty program that many services offer, and how that program is a subsect of the wider Cybersecurity field. 
+          AI is being spearheaded and manipulated by AI (Stewart, 2026). From a eagilitarian lens, this demonstates that the avereage customer or client is at risk from a lot more than just "expert" hackers in the industry, as people are 
+          now able to use AI to generate harmful material on a cheap, effective scale. This means that in order to regulate or ensure that AI is used fairly and in a ethical manner, one has to ensure that the public has equal access towards it's use cases,
+          which in this case could mean that it's capabilites are purposefully hinders or limited in an effort to prevent attacks from occuring from even the most unexperienced attacker. 
+        </p>
+
+        <p>
+          When less-skilled attackers can use LLM-generated payloads to harvest sensitive information rather than relying solely on high-skill manual craft, defenders, maintainers, and users who lack advanced detection or response 
+          resources face heightened exposure. Rather than treating security risks as a neutral technical problem, an we have to understand that AI-enabled threats create uneven vulnerability across systems and people with unequal 
+          capacity to defend against them. Perhaps the future of AI also means that AI-generated attacks can be mitigated by AI-based defenses, providing a vast capability for AI to be used for both "good" and "bad" accordingly. 
+        </p>
       </section>
       <section class="topic-section">
-        <h2>Building resilience</h2>
-        <!-- Optional section image:
+        <h2>Why does it matter?</h2>
+
         <figure class="topic-image">
-          <img src="images/resilience.jpg" alt="Describe the image">
+          <img src="assets/RiskDiagram.png" alt="Venn Diagram of Risks and Benefits of AI in Cybersecurity">
         </figure>
-        -->
-        <p>Good security practices remain important: use unique passwords and multifactor authentication, keep software updated, maintain backups, and verify unexpected requests through a trusted channel. Organizations can pair these basics with clear reporting processes and regular review of AI-enabled tools.</p>
-        <p>Resilience comes from people, processes, and technology working together—not from relying on a single automated system.</p>
+
+        <p>
+          Altough PhantomRaven is just one example, it goes to show that AI has vast capabilites dependant on the manners in which it's implemented. For some, this may mean utilizing it to attack organizations and steal data, but for others, this 
+          may mean using it as a protective measure that develops and improves with each time it happens to fail. Threat Analysis is quite nuanced under these lenses, and there is a fine balance between using these attacks to grow and make AI more
+          powerful all around, as well as allowing ANYONE to use AI to develop their own malicous programs or code. Cybersecurity is not within a vacumn, and only time can tell just how impactful AI will be in regard to managing threats overall, as well
+          as well as how that plays in the way that the average person like us uses it. 
+        </p>
       </section>
       <a class="topic-back" href="index.html">← Back to all topics</a>
     </div>
   </main>
-  <footer class="topic-footer topic-shell"><a href="index.html">Home</a></footer>
   <script src="scripts/menu.js" defer></script>
 </body>
 </html>
