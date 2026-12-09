@@ -113,12 +113,6 @@
   transition: color .2s;
 }
 
-.site-menu-links a::after {
-  content: "↗";
-  color: var(--blue-bright);
-  font-size: .7em;
-}
-
 .site-menu-links a:hover {
   color: var(--blue-bright);
 }

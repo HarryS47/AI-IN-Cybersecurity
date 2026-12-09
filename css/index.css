@@ -245,14 +245,6 @@ h1 .second-line {
   line-height: 1.6;
 }
 
-.topic-arrow {
-  align-self: flex-end;
-  margin-top: auto;
-  padding-top: 1.5rem;
-  color: var(--blue-bright);
-  font-size: 1.35rem;
-}
-
 footer {
   display: flex;
   justify-content: space-between;
